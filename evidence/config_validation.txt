@@ -1,0 +1,3 @@
+i: suricata: This is Suricata version 8.0.3 RELEASE running in SYSTEM mode
+i: mpm-hs: Rule group caching - loaded: 122 newly cached: 0 total cacheable: 122
+i: suricata: Configuration provided was successfully loaded. Exiting.

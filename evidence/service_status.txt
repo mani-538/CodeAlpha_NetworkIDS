@@ -1,0 +1,17 @@
+● suricata.service - Suricata IDS/IDP daemon
+     Loaded: loaded (/usr/lib/systemd/system/suricata.service; enabled; preset: enabled)
+     Active: active (running) since Mon 2026-12-14 14:41:15 UTC; 35min ago
+ Invocation: 9c6596202cee47c9adef636ab2b093e3
+       Docs: man:suricata(8)
+             man:suricatasc(8)
+             https://suricata.io/documentation/
+   Main PID: 1736 (Suricata-Main)
+      Tasks: 22 (limit: 9082)
+     Memory: 488M (peak: 570.2M)
+        CPU: 1min 6.009s
+     CGroup: /system.slice/suricata.service
+             └─1736 /usr/bin/suricata -D --af-packet -c /etc/suricata/suricata.yaml --pidfile /var/run/suricata/suricata.pid
+
+Dec 14 14:41:05 DESKTOP-EA84HJU systemd[1]: Starting suricata.service - Suricata IDS/IDP daemon...
+Dec 14 14:41:05 DESKTOP-EA84HJU suricata[1735]: i: suricata: This is Suricata version 8.0.3 RELEASE running in SYSTEM mode
+Dec 14 14:41:15 DESKTOP-EA84HJU systemd[1]: Started suricata.service - Suricata IDS/IDP daemon.

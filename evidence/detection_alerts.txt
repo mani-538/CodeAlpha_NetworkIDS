@@ -1,0 +1,2 @@
+12/14/2026-14:43:45.397183  [**] [1:1000001:1] LOCAL TEST - HTTP traffic detected [**] [Classification: (null)] [Priority: 3] {TCP} 172.31.119.212:33642 -> 217.160.0.187:80
+12/14/2026-14:43:45.822996  [**] [1:2100498:7] GPL ATTACK_RESPONSE id check returned root [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 217.160.0.187:80 -> 172.31.119.212:33642
